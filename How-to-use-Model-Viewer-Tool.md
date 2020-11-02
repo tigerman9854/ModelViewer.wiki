@@ -8,7 +8,7 @@ There are several default functions that user should be know.
 * When users hold the mouse wheel, they could zoom the object.
 ### Reset
 * Click the View Menu, and choose Reset to reset the object.
-# Load Model
+### Load Model
 When users run the project, they should see a default windows. 
-# Screenshot
+### Screenshot
 * Click the File menu, and choose Screenshot.
