@@ -11,6 +11,7 @@ There are several default functions that user should be know.
 
 ### Load Model
 * Click the File Menu, and choose Load
+![](https://github.com/tigerman9854/ModelViewer/blob/main/images/load.png)
 * Click "Load Model" button in the middle of the window.
 ### Screenshot
 * Click the File menu, and choose Screenshot.
