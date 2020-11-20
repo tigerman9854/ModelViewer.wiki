@@ -11,5 +11,6 @@ There are several default functions that user should be know.
 
 ### Load Model
 * Click the File Menu, and choose Load
+* Click "Load Model" button in the middle of the window.
 ### Screenshot
 * Click the File menu, and choose Screenshot.
